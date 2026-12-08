@@ -1,0 +1,237 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{graphicx}
+
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\setlength{\tabcolsep}{0in}
+
+% Margins adjustment for 1-page fit
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\titleformat{\section}{
+  \scshape\raggedright\large\bfseries
+}{}{0em}{}[\titlerule \vspace{-1pt}]
+
+\titlespacing*{\section}{0pt}{1pt}{4pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+
+%-------------------------
+% Custom Commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+% Standard Subheading (For Education)
+\newcommand{\resumeSubheading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textbf{#2} \\
+\textit{#3} & \textit{#4} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+% FIXED: New command for entries without Role/Location to avoid extra space
+\newcommand{\resumeProjectHeading}[2]{
+\vspace{-2pt}\item
+\begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textbf{#2} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+%-------------------------
+\begin{document}
+
+% NAME & CONTACT
+
+
+\begin{center}
+    {\Huge \textbf{SANJEEV KUMAR}} \\
+    \vspace{2pt}
+    \textbf{Cloud + DevOps} \\
+    \vspace{2pt}
+    \small
+    \faMapMarker\ Delhi (Open to Relocate) \quad
+    \href{tel:+916378287971}{\faPhone\ +91-6378287971} \quad
+    \href{mailto:sanjeev9cs@gmail.com}{\faEnvelope\ sanjeev9cs@gmail.com} \quad
+    \href{https://github.com/sanjeev9cs}{\faGithub\ sanjeev9cs} \quad
+    \href{https://linkedin.com/in/sanjeev9cs}{\faLinkedin\ sanjeev9cs} \\
+    \vspace{2pt}
+    \href{https://sanjeev9cs.netlify.app}{\faGlobe\ My-Portfolio} \quad
+    \href{https://storepass-sanjeev9cs.netlify.app/}{\faGlobe\ My-Website} 
+\end{center}
+
+\vspace{-8pt}
+% SUMMARY
+% \section{SUMMARY}
+% \small\justify{Currently working at Bharat Jagriti Pvt. Ltd., managing the company's live multiple servers. Hands-on experience with AWS services including EC2, S3, IAM, and VPC, along with Docker and Kubernetes orchestration. Skilled in MERN stack development and security testing (VAPT) using Burp Suite and OWASP ZAP. Strong knowledge of networking (CCNA) and Linux systems.
+% }
+
+% SUMMARY
+\section{SUMMARY}
+\normalsize\justify{Results-driven Cloud & DevOps Engineer actively involved in building, deploying, and maintaining infrastructure for the Bharat Jagriti application across 14+ production servers on multiple cloud platforms. Skilled in AWS services (EC2, S3, SQS, Lambda, and 20+ services), containerization, orchestration, and CI/CD automation. Strong foundation in Linux system administration and CCNA networking, with additional expertise in MERN stack development and Web Application Penetration Testing (VAPT).}
+
+
+
+% EDUCATION
+\section{EDUCATION}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Arya Institute of Engg. Technology \& Management}{2022 -- 2026}
+{B.Tech in Computer Science \& Engg. | CGPA: 9.1}{Jaipur, Rajasthan}
+\resumeSubHeadingListEnd
+
+
+
+
+
+% EXPERIENCE
+\section{EXPERIENCE}
+\resumeSubHeadingListStart
+
+
+\resumeProjectHeading
+{Role as a DevOps Engineer, GlowApps Pvt. Ltd.}{Aug 2026 -- Present Time}
+\resumeItemListStart
+\resumeItem{Orchestrated, deployed, and currently maintain 14+ high-availability production servers across AWS, DigitalOcean, and Utho, configuring domain mappings and Nginx reverse proxies for zero-downtime performance.}
+\resumeItem{Automated end-to-end CI/CD pipelines using Docker, Jenkins, and Kubernetes, ensuring seamless Linux system administration, proactive monitoring, and instant incident resolution.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+{Cloud + DevOps Training, REGex}{July 2025 -- May 2026}
+\resumeItemListStart
+\resumeItem{Managed AWS infrastructure using EC2, S3, IAM, and VPC for 10+ scalable applications.}
+\resumeItem{Built CI/CD pipelines using Jenkins, Docker, and Kubernetes, improving deployment speed by 40\%.}
+
+\resumeItemListEnd
+
+\resumeProjectHeading
+{CCNA Routing and Switching, Mind Luster}{Aug 2025 -- Jan 2026}
+\resumeItemListStart
+\resumeItem{Configured routers and switches using OSPF, RIP, VLAN, and DHCP protocols.}
+\resumeItem{Designed multi-area OSPF topology improving routing efficiency by 30\%.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{Web Development Training, REGex}{Jan 2025 -- Jul 2025}
+\resumeItemListStart
+\resumeItem{Built 5+ full-stack web applications using React, Node.js, Express, and MongoDB.}
+\resumeItem{Developed RESTful APIs and improved backend performance by 25\%.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{VAPT + Cybersecurity Training, Defronix}{Sep 2024 -- Jun 2025}
+\resumeItemListStart
+\resumeItem{Performed vulnerability assessments on 8+ web applications using Burp Suite and OWASP ZAP.}
+\resumeItem{Identified SQL Injection and XSS vulnerabilities, reducing security risks by 40\%.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+\vspace{-2pt}
+% PROJECTS
+\section{PROJECTS}
+\resumeSubHeadingListStart
+
+
+\resumeSubheading
+{Bharat Jagriti App – Production Infrastructure (14+ Servers)}{Dec 2026}
+{Cloud Infrastructure \& CI/CD Automation | Docker, Jenkins, Nginx, Linux, GateWay, Redis}{}
+\resumeItemListStart
+\resumeItem{Managed and maintained multiple production and backup servers across, DigitalOcean, and Utho, ensuring application availability and infrastructure reliability.}
+
+\resumeItem{Implemented Docker-based deployment workflows and CI/CD automation using Jenkins, GitHub Actions and Git.}
+
+\resumeItem{Configured Nginx reverse proxies, API Gateway routing, DNS records, SSL certificates, and backend service connectivity.}
+
+% \resumeItem{Performed production troubleshooting, container health checks, log analysis, server monitoring, and backup infrastructure maintenance.}
+
+
+% \resumeItem{Developed containerized AI-based adaptive learning platform using Docker and microservice architecture.}
+% \resumeItem{Implemented personalized learning paths, quiz generation, and AI-based feedback system.}
+\resumeItemListEnd
+
+
+
+\resumeSubheading
+{Cloud Doc}{Jun-2026}
+{AWS: EC2, S3, SQS, Lambda, DynamoDB, SNS, CloudWatch, IAM, VPC }{}
+\resumeItemListStart
+\resumeItem{I build cloud-doc using AWS Lambda, SQS, SNS, and DynamoDB for document processing and alerts.}
+\resumeItem{Secured S3 storage using AWS IAM access controls and monitored system performance with Amazon CloudWatch.}
+\resumeItemListEnd
+
+
+% \resumeSubheading
+% {AI Adaptive Learning Platform}{2026}
+% {Docker, Node.js, React, OpenAI API}{}
+% \resumeItemListStart
+% \resumeItem{Developed containerized AI-based adaptive learning platform using Docker and microservice architecture.}
+% \resumeItem{Implemented personalized learning paths, quiz generation, and AI-based feedback system.}
+% \resumeItemListEnd
+
+% \resumeSubheading
+% {Assignment Submission Portal}{2025}
+% {Python | AWS EC2 | Amazon S3 | Amazon DynamoDB | IAM }{}
+% \resumeItemListStart
+% \resumeItem{Developed and deployed a Flask-based Assignment Submission Portal on AWS EC2.
+% }
+% \resumeItem{Enabled secure PDF storage on Amazon S3 with IAM-based access control.}
+% \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-2pt}
+% SKILLS
+\section{TECHNICAL SKILLS}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Cloud / IaC:} EC2, S3, SQS, SNS, DynamoDB, RDS, CloudWatch,  IAM, VPC, Lambda, Route53, ECS, CloudFront \\
+     \textbf{DevOps \& Automation:} Docker, Kubernetes, YAML, CI/CD Pipelines, Jenkins \\
+     \textbf{Networking:} Routing, Switching, Topology, OSPF, VLAN, TCP/IP, Subnetting, DHCP, MPLS, BGP, Cisco Packet Tracer \\
+     \textbf{Cybersecurity \& VAPT:} Web \& API Penetration Testing, OWASP Top 10 (SQLi, XSS), Burp Suite, OWASP ZAP, Vulnerability Assessment\\
+     \textbf{Web Technologies:} HTML, CSS, JavaScript, React.js, Node.js, Express.js, REST APIs, Next.js \\
+     \textbf{Databases:} MongoDB, MySQL
+     \textbf{Languages:} C, C++, Java, Python \\
+     \textbf{Developer Tools:} VS Code, Git, GitHub, Postman, Linux
+    }}
+\end{itemize}
+
+% CERTIFICATIONS
+% CERTIFICATIONS
+% CERTIFICATIONS
+\vspace{-10pt} % <-- Isse CERTIFICATIONS ka title thoda UPAR aa jayega
+\section{CERTIFICATIONS}
+\begin{itemize}[leftmargin=0.15in, itemsep=-3pt]
+  \resumeItem{DevOps Role for BharatJagriti App (GlowApps Pvt. Ltd.)}
+  \resumeItem{Cloud + DevOps (REGex)}
+  \resumeItem{CCNA (Mind Luster)}
+  \resumeItem{Web Development (REGex)}
+  \resumeItem{VAPT + Cybersecurity (Defronix)}
+\end{itemize}
+
+\end{document} 
+
+
